@@ -7,5 +7,6 @@ services:
 
   evaluation:
     build: ./src/evaluation
+    profiles: ["evaluation"] # Not started by `make`, only by `make evaluation`
     depends_on:
       - news-classifier-api

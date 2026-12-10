@@ -15,6 +15,20 @@ In the files of this repository, you will find the basic structure needed to get
 
 ---
 
+### Prerequisites
+
+Docker with the Compose plugin (`docker compose`) and `make`:
+
+```bash
+sudo apt-get update && sudo apt-get install -y make
+```
+
+* `make` : builds and starts the services. The API loads its model before it answers: wait until `curl http://localhost:8080/` responds.
+* `make evaluation` : sends a sample of articles to the `/evaluate` endpoint that you will create in chapter 4.
+* `make stop` : stops the services.
+
+---
+
 ### Project Structure
 
 The repository's structure is intentionally simple to allow you to build it step by step during the course.
